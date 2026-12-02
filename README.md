@@ -6,7 +6,7 @@ A simple static research website published through GitHub Pages at https://adria
 
 **Transient Flow and Pressure in Six Narrow Ocarina Geometries**
 
-Adrian Seeley, 2 December 2026. Manuscript draft, 107 pages, 86 figures and 23 references.
+Adrian Seeley, 2 December 2026. 107 pages, 86 figures and 23 references.
 
 The PDF is served at `/papers/ocarina-computational-pilot.pdf`. It contains a preliminary computational pilot and numerical failure audit; it is not represented as peer reviewed or physically validated.
 

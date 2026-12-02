@@ -6,66 +6,24 @@
     <meta name="color-scheme" content="light">
     <meta name="author" content="Adrian Seeley">
     <meta name="theme-color" content="#f8fafc">
-    <meta name="description" content="Research by Adrian Seeley. Read and download a preliminary computational study of flow and pressure in six narrow ocarina geometries.">
+    <meta name="description" content="Six related thin ocarina geometries were configured for transient compressible flow calculations with a steady 12 m/s inlet.">
     <link rel="canonical" href="https://adrianseeley.com/">
     <link rel="stylesheet" href="/styles.css">
-    <title>Adrian Seeley — Research</title>
+    <title>Transient Flow and Pressure in Six Narrow Ocarina Geometries</title>
   </head>
   <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-
-    <div class="page">
-      <header class="site-header">
-        <a class="site-name" href="/" aria-label="Adrian Seeley, home">Adrian Seeley</a>
-        <nav aria-label="Main navigation">
-          <a href="#paper">Research</a>
-          <a href="https://github.com/adrianseeley/adrianseeley.github.io">GitHub</a>
-        </nav>
-      </header>
-
-      <main id="main">
-        <article id="paper" aria-labelledby="paper-title">
-          <header class="paper-header">
-            <p class="eyebrow">Research / Working paper</p>
-            <h1 id="paper-title">Transient Flow and Pressure in Six Narrow Ocarina Geometries</h1>
-            <p class="subtitle">A computational pilot, signal comparison and numerical failure audit</p>
-            <div class="paper-meta">
-              <span>Adrian Seeley</span>
-              <span class="meta-separator" aria-hidden="true">/</span>
-              <time datetime="2026-12-02">2 December 2026</time>
-              <span class="draft-label">Manuscript draft</span>
-            </div>
-          </header>
-
-          <div class="paper-body">
-            <section class="summary" aria-labelledby="about-title">
-              <h2 id="about-title">About the study</h2>
-              <p>This computational pilot examines transient flow and pressure in six simulated thin ocarina geometries. It compares signals across 25 pressure channels and audits numerical failures to make the limits of the simulations explicit.</p>
-              <p class="scope-note">The manuscript includes pressure waveforms, spectra, geometry renderings, and complete probe and flow-field atlases.</p>
-
-              <div class="paper-actions">
-                <a class="download-link" href="/papers/ocarina-computational-pilot.pdf" download="ocarina-computational-pilot.pdf">Download PDF <span class="download-size">34.3 MB</span></a>
-                <a class="read-link" href="/papers/ocarina-computational-pilot.pdf">Read paper</a>
-              </div>
-            </section>
-
-            <aside class="document-details" aria-labelledby="details-title">
-              <h2 id="details-title">The manuscript</h2>
-              <dl>
-                <div><dt>Length</dt><dd>107 pages</dd></div>
-                <div><dt>Figures</dt><dd>86</dd></div>
-                <div><dt>References</dt><dd>23</dd></div>
-                <div><dt>Format</dt><dd>PDF · 34.3 MB</dd></div>
-              </dl>
-            </aside>
-          </div>
-        </article>
-      </main>
-
-      <footer class="site-footer">
-        <p>© 2026 Adrian Seeley</p>
-        <a href="https://github.com/adrianseeley/adrianseeley.github.io">Site source on GitHub</a>
-      </footer>
-    </div>
+    <main>
+      <article aria-labelledby="paper-title">
+        <header>
+          <h1 id="paper-title">Transient Flow and Pressure in Six Narrow Ocarina Geometries</h1>
+          <p class="date"><time datetime="2026-12-02">2 December 2026</time></p>
+        </header>
+        <section class="abstract" aria-labelledby="abstract-title">
+          <h2 id="abstract-title">Abstract</h2>
+          <p>Six related thin ocarina geometries were configured for transient compressible flow calculations with a steady 12 m/s inlet. All original calculations terminated after approximately 11-14 ms of simulated time, before the requested 50 ms duration. This study reconstructs the realized models and analyzes twenty-five original pressure channels, selected cell-centre field archives and bounded solver/service records. The central comparison uses physical 1-10 ms, excluding the largest startup pulse and final failure tails without assuming a settled oscillation. Native Hann-windowed spectra have 111.099 Hz bin spacing. NearMic linearly detrended RMS spans 5.926-6.695 Pa, while local spectral components and internal-probe behavior differ among geometries. An implementation-and-geometry audit establishes that the configured bulk damping shell has zero spatial support throughout the mesh; the wave-transmissive pressure boundary remains configured. The 1 mm windway is resolved by only two cells across its width. Latest spatial archives contain localized extreme computed states that sparse probes miss. All cases abort on a negative incoming temperature guess during thermodynamic inversion; automatic retry cessation is separately explained by service rate limiting. Pressure safeguards also change on restart. These findings document reproducible analysis of a preserved first pass and its limitations, rather than validated pitch, sound power or a unique failure cause. A staged programme of admissibility, refinement, boundary and physical tests is proposed. All visualizations are original and derived from preserved evidence.</p>
+        </section>
+        <p class="download"><a href="/papers/ocarina-computational-pilot.pdf" download="ocarina-computational-pilot.pdf">Download PDF</a></p>
+      </article>
+    </main>
   </body>
 </html>
